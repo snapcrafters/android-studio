@@ -10,7 +10,7 @@ description: |
   building unique and high quality apps.
 grade: stable
 confinement: classic
-base: core22
+base: core26
 compression: lzo
 architectures:
   - build-on: amd64
