@@ -12,8 +12,10 @@ grade: stable
 confinement: classic
 base: core26
 compression: lzo
-architectures:
-  - build-on: amd64
+platforms:
+  amd64:
+    build-on: amd64
+    build-for: amd64
 apps:
   android-studio:
     command: bin/studio.sh
