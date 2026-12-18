@@ -10,10 +10,10 @@ description: |
   building unique and high quality apps.
 grade: stable
 confinement: classic
-base: core22
+base: core26
 compression: lzo
-architectures:
-  - build-on: amd64
+platforms:
+  amd64:
 apps:
   android-studio:
     command: bin/studio.sh
